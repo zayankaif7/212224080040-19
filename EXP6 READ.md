@@ -27,6 +27,8 @@ To create a 3D surface model using different surface modelling tools available i
 
 ## Output
 A 3D surface model is created using suitable surface modelling operations.
+<img width="1600" height="730" alt="WhatsApp Image 2026-12-29 at 14 38 40" src="https://github.com/user-attachments/assets/ffd383f1-ce36-4c9c-a01b-ddb0cb1c9028" />
+
 
 ## Result
 Thus, the 3D surface model was successfully created using surface modelling tools in CAD software.
