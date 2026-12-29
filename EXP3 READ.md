@@ -31,3 +31,4 @@ A 3D solid model is created by moving the selected sketch profile along the defi
 
 ## Result
 Thus, the 3D solid model was successfully created using the Sweep operation.
+https://drive.google.com/file/d/138TaTP2Gd1Nl4jTg1Jqm2g6VZPX5JVLn/view?usp=drive_link
