@@ -33,3 +33,5 @@ The simulation produces the deformation shape, displacement distribution and von
 
 ## RESULT
 Thus, the structural analysis of the simply supported beam was successfully performed using CATIA V5, and its deformation, displacement and stress distribution were studied.
+
+https://drive.google.com/file/d/11PGs9rowvsvppeXk_0i4m5tz9J_tW0uU/view?usp=drive_link
