@@ -23,6 +23,8 @@ To create a 3D solid model from a 2D sketch using the Pad operation in CAD softw
 
 ## Output
 A 3D solid model is created by extending the 2D sketch along a specified direction using the Pad operation.
+<img width="1600" height="646" alt="WhatsApp Image 2026-12-29 at 14 37 00" src="https://github.com/user-attachments/assets/03090420-efc2-4bbd-819b-a4fb3ecb0759" />
+
 
 
 
