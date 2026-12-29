@@ -25,6 +25,8 @@ To create a 3D solid model by revolving a 2D sketch profile around a specified a
 
 ## Output
 A 3D solid model is created by rotating the 2D sketch profile around a selected axis through 360 degrees.
+<img width="1600" height="689" alt="WhatsApp Image 2026-12-29 at 14 37 15" src="https://github.com/user-attachments/assets/50767851-4ffd-4499-b18c-c903405aa328" />
+
 
 ## Result
 Thus, the 3D solid model was successfully created using the Revolve operation.
