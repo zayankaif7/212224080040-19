@@ -27,6 +27,7 @@ To create a Geneva wheel assembly by designing and assembling the required compo
 
 ## Output
 A 3D gear wheel assembly is created with properly modelled components and suitable alignment.
+<img width="1600" height="730" alt="WhatsApp Image 2026-12-29 at 14 38 40" src="https://github.com/user-attachments/assets/ffd383f1-ce36-4c9c-a01b-ddb0cb1c9028" />
 
 
 ## Result
