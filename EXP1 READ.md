@@ -30,3 +30,4 @@ A 3D solid model is created by extending the 2D sketch along a specified directi
 
 ## Result
 Thus, the 3D solid model was successfully created from a 2D sketch using the Pad operation.
+https://drive.google.com/file/d/138TaTP2Gd1Nl4jTg1Jqm2g6VZPX5JVLn/view?usp=drive_link
