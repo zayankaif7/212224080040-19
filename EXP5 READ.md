@@ -1,4 +1,4 @@
-# EXPERIMENT 5: ASSEMBLY 2 – GEAR WHEEL
+# EXPERIMENT 5: ASSEMBLY 2 
 
 ## Aim
 To create a gear wheel assembly by designing and assembling the required components using CAD software.
