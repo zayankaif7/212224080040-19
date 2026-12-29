@@ -26,6 +26,8 @@ To create a complex 3D surface model using advanced surface modelling techniques
 
 ## Output
 A complex 3D surface model is created by combining different surface modelling operations.
+<img width="1600" height="656" alt="WhatsApp Image 2026-12-29 at 14 40 59" src="https://github.com/user-attachments/assets/6d0766f5-6f71-4a9b-8144-ba4ae4be5303" />
+
 
 ## Result
 Thus, the complex 3D surface model was successfully created using advanced surface modelling techniques.
