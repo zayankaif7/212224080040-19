@@ -24,6 +24,8 @@ To create a 3D surface model using different surface modelling tools and techniq
 
 ## OUTPUT
 A 3D surface model is created successfully using CATIA V5 surface modelling tools.
+<img width="1600" height="649" alt="WhatsApp Image 2026-12-29 at 14 41 15" src="https://github.com/user-attachments/assets/0fd8cac2-eacc-4781-be4f-09fd3c9f0d88" />
+
 
 ## RESULT
 Thus, the required 3D surface model was created successfully using various surface modelling techniques in CATIA V5.
