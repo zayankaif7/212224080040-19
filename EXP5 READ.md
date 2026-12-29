@@ -1,7 +1,7 @@
-# EXPERIMENT 5: ASSEMBLY 2 
+# EXPERIMENT 5: ASSEMBLY 2 Geneva wheel 
 
 ## Aim
-To create a gear wheel assembly by designing and assembling the required components using CAD software.
+To create a Geneva wheel assembly by designing and assembling the required components using CAD software.
 
 ## Tools Required
 - CAD software (CATIA / SolidWorks / Fusion 360)
@@ -27,8 +27,6 @@ To create a gear wheel assembly by designing and assembling the required compone
 
 ## Output
 A 3D gear wheel assembly is created with properly modelled components and suitable alignment.
-<img width="1600" height="674" alt="WhatsApp Image 2026-12-29 at 14 38 29" src="https://github.com/user-attachments/assets/bd630be4-3f78-4149-a990-66062b21fa89" />
-<img width="1600" height="652" alt="WhatsApp Image 2026-12-29 at 14 38 29 (1)" src="https://github.com/user-attachments/assets/917b7ce3-ad86-4dfd-9444-636bf1535ea8" />
 
 
 ## Result
