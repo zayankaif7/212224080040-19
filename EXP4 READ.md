@@ -24,6 +24,10 @@ To create a 3D assembly by combining multiple individual components using assemb
 
 ## Output
 A complete 3D assembly model is obtained by combining individual components using suitable assembly constraints.
+<img width="1600" height="647" alt="WhatsApp Image 2026-12-29 at 14 37 54" src="https://github.com/user-attachments/assets/b143afa6-5e2a-40fd-8489-59a8bf4b5200" />
+
+
+
 
 ## Result
 Thus, the 3D assembly model was successfully created by combining multiple components using assembly design tools.
