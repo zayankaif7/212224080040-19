@@ -30,3 +30,4 @@ A 3D gear wheel assembly is created with properly modelled components and suitab
 
 ## Result
 Thus, the gear wheel was successfully modelled and assembled using CAD software.
+https://drive.google.com/file/d/138TaTP2Gd1Nl4jTg1Jqm2g6VZPX5JVLn/view?usp=drive_link
