@@ -30,6 +30,8 @@ To perform structural analysis of a simply supported beam using simulation softw
 
 ## OUTPUT
 The simulation produces the deformation shape, displacement distribution and von Mises stress distribution of the simply supported beam under the applied load.
+<img width="1600" height="681" alt="WhatsApp Image 2026-12-30 at 12 58 35" src="https://github.com/user-attachments/assets/9625e5e5-08a3-475f-b33c-22ee59680446" />
+
 
 ## RESULT
 Thus, the structural analysis of the simply supported beam was successfully performed using CATIA V5, and its deformation, displacement and stress distribution were studied.
