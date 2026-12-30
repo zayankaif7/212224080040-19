@@ -25,6 +25,8 @@ To perform structural analysis of a cantilever beam using simulation software an
 10. Run the simulation to obtain the analysis results.
 11. View the deformation, displacement and von Mises stress distribution.
 12. Save the simulation results.
+13. <img width="1600" height="681" alt="WhatsApp Image 2026-12-30 at 12 58 35" src="https://github.com/user-attachments/assets/254ea542-4be1-43b5-ae66-dc7e0177d955" />
+
 
 ## OUTPUT
 The simulation produces the deformation shape, displacement distribution and von Mises stress distribution of the cantilever beam under the applied load.
