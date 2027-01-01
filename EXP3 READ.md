@@ -25,7 +25,8 @@ To create a 3D solid model by moving a 2D sketch profile along a selected path u
 
 ## Output
 A 3D solid model is created by moving the selected sketch profile along the defined path.
-<img width="1600" height="699" alt="WhatsApp Image 2026-12-29 at 14 37 25" src="https://github.com/user-attachments/assets/489f421b-9c2b-48b2-ab62-aa931058a721" />
+<img width="1600" height="661" alt="image" src="https://github.com/user-attachments/assets/f43877b2-952f-4e29-b113-9d0a64b64eee" />
+
 
 
 
